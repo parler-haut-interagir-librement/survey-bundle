@@ -27,10 +27,10 @@
         "ext-sodium": "*",
         "doctrine/dbal": "^4.5",
         "phil/form-logic": "^0.1@dev",
-        "phil/forms-bundle": "^0.2@dev",
+        "phil/forms-bundle": "^0.3@dev",
         "phil/import-wizard": "^0.1@dev",
         "phil/poll": "^0.1@dev",
-        "phil/url": "^0.1@dev",
+        "phil/url": "^0.1.2@dev",
         "psr/clock": "^1.0",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
@@ -43,23 +43,22 @@
         "twig/twig": "^3.31.1"
     },
     "require-dev": {
+        "ext-intl": "*",
         "doctrine/doctrine-bundle": "^3.3",
         "doctrine/orm": "^3.7",
-        "phil/privacy-bundle": "^0.3@dev",
+        "phil/privacy-bundle": "^0.4@dev",
         "phpunit/phpunit": "^13.4",
         "psr/event-dispatcher": "^1.0",
         "psr/log": "^3.0",
         "symfony/browser-kit": "^8.2",
         "symfony/cache": "^8.2",
-        "symfony/cache-contracts": "^3.6",
         "symfony/clock": "^8.2",
         "symfony/console": "^8.2",
         "symfony/css-selector": "^8.2",
-        "symfony/dom-crawler": "^8.1",
+        "symfony/dom-crawler": "^8.2",
         "symfony/event-dispatcher": "^8.2",
         "symfony/event-dispatcher-contracts": "^3.6",
         "symfony/framework-bundle": "^8.2",
-        "symfony/lock": "^8.2",
         "symfony/messenger": "^8.2",
         "symfony/process": "^8.2",
         "symfony/scheduler": "^8.2",
@@ -68,11 +67,11 @@
         "twig/extra-bundle": "^3.24"
     },
     "suggest": {
+        "ext-intl": "For the labels that follow a count, ICU messages that the translator formats with it",
         "doctrine/orm": "To add the tables to the schema the ORM generates, for doctrine:migrations:diff",
         "phil/privacy-bundle": "For the responses that name a person, and their participations, in the export and the erasure of their data",
-        "symfony/cache-contracts": "To keep the last run of the schedule in a cache pool",
         "symfony/console": "For phil:survey:export, phil:survey:import and phil:survey:import-questions",
-        "symfony/lock": "To keep the schedule to one worker",
+        "symfony/lock": "For the lock that keeps the schedule to one worker at a time, through lock.factory",
         "symfony/messenger": "To run the purge of the schedule",
         "symfony/scheduler": "To purge the responses past their retention every day",
         "twig/extra-bundle": "To register the html_attr function of twig/html-extra the templates use"
@@ -91,7 +90,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.3.x-dev"
         }
     }
 }
