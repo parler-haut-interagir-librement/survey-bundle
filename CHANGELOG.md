@@ -1,8 +1,25 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/survey-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.3.2-alpha - 2026-12-08
+
+### Security
+
+- Requires `phil/forms-bundle` 0.3.1-alpha, whose messages no longer copy a recipient's address, and show a webhook URL
+  by its origin alone; earlier versions are no longer accepted.
+- Requires `phil/import-wizard` 0.2.0-alpha, which bounds the cells of a whole file and reads its rows one at a time;
+  earlier versions are no longer accepted.
+
+### Changed
+
+- Requires `phil/url` 0.1.6-alpha, released beside this version; earlier versions are no longer accepted.
+- `DbalResponseRepository` waits before it retries a deadlock on the `clock` service, `ClockInterface::sleep()`, no
+  longer by `usleep()`: it takes Symfony's clock last, optional, `Clock::get()` without one. `symfony/clock` is required.
 
 ## 0.3.1-alpha - 2026-12-02
 
