@@ -6,6 +6,16 @@ All notable changes to `phil/survey-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.4-alpha - 2026-12-18
+
+### Changed
+
+- Accepts `phil/url` 0.3, the minor version its main branch opens, as well as 0.2.
+
+### Security
+
+- Requires `phil/forms-bundle` 0.4.3-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.3.3-alpha - 2026-12-16
 
 ### Changed

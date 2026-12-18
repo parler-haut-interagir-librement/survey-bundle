@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=6b8f5da26b5fe95e02e4b590ceb7b9beef8799baa5aea9a54333dd12793e7208 -->
+<!-- phil-dev source-sha256=6e9a7dd6b09bbd973a7590b5c77f29a9f13d4e33671ae227ed6e230e948494ab -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/survey-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.4-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+
+### Sécurité
+
+- Exige `phil/forms-bundle` 0.4.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.3.3-alpha - 2026-12-16
 

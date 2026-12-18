@@ -1,5 +1,7 @@
 # phil/survey-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/survey-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/survey-bundle)
+
 **Run surveys that adapt to each answer: conditional sections, ranking and matrix questions, cross quotas, anonymous
 by default, results shown above a threshold.**
 
@@ -82,7 +84,7 @@ $questionnaires->fromTemplate('session_feedback', 'keynote', 'Feedback on the ke
 
 ## Requirements
 
-PHP 8.5 or later and Symfony 8.2 or later.
+PHP 8.5 or later and Symfony 8.2.2 or later.
 
 ## Contributing
 

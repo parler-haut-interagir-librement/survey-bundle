@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=17aa5a06b77a67b657bd0d3a4070b56ada8cc3ef55cf28dc3bb55a51d5b27803 -->
+<!-- phil-dev source-sha256=d60a16f37151d90495c6815946905f32eee95d721183be63ca3b7d9cae8d6e76 -->
 # phil/survey-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/survey-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/survey-bundle)
 
 **Menez des sondages qui s'adaptent à chaque réponse : sections conditionnelles, questions de classement et de matrice,
 quotas croisés, anonymat par défaut, résultats affichés au-delà d'un seuil.**
@@ -87,7 +89,7 @@ $questionnaires->fromTemplate('session_feedback', 'keynote', 'Feedback on the ke
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente, et Symfony 8.2 ou une version plus récente.
+PHP 8.5 ou une version plus récente, et Symfony 8.2.2 ou une version plus récente.
 
 ## Contribuer
 
