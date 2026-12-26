@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=750b42a54b6922391db1160a569a227d3eab34a6bfe5141a85ad0c39140b815b -->
+<!-- phil-dev source-sha256=2cb7b464c8a05b1038bcca1990512fa64ef7716921cc509249538b57f1605341 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,41 @@
 Tous les changements notables de `phil/survey-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2026-12-26
+
+### Ajouté
+
+- `rate_limit`, la limite du formulaire public : 60 réponses par 10 minutes d'un même réseau à un même questionnaire,
+  active par défaut. Au-delà, la page répond 429 avec `Retry-After` et garde ce qui a été saisi.
+- La recette de la 0.4, dans `recipe/0.4`.
+
+### Modifié
+
+- **Rupture.** Dans l'environnement `prod`, le conteneur ne se construit pas tant que la limite compte dans une réserve de
+  cache propre à chaque serveur, ce qu'est `cache.app` par défaut. Nommez une réserve sur un stockage partagé dans
+  `rate_limit.cache_pool`, ou mettez `rate_limit.single_server: true` quand l'application tourne sur un seul serveur.
+- `questionnaire.html.twig` reçoit `limited`, vrai quand la limite a refusé la réponse. Votre propre version du gabarit
+  s'en sert pour afficher `survey.limited`, sinon la page revient sans explication.
+- Accepte `phil/forms-bundle` 0.5, la version mineure qu'ouvre sa branche principale, ainsi que la 0.4 dès la 0.4.4.
+- Exige `phil/rate-limit` 0.2, la version mineure qu'ouvre sa branche principale, et aucune plus ancienne.
+- Les dépendances de développement acceptent `phil/privacy-bundle` 0.7, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.6.
+
+### Corrigé
+
+- Un répondant qui envoie le formulaire deux fois apprend que ses réponses ont été reçues et gardées, et que rien n'a été
+  ajouté : le deuxième clic montrait les erreurs de ses réponses, ou un questionnaire fermé quand il l'était depuis.
+
+### Sécurité
+
+- Exige `phil/import-wizard` 0.3.2-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Le formulaire public d'un questionnaire est limité : n'importe qui pouvait l'envoyer sans fin, et remplir les tables,
+  les quotas et les résultats.
+- Les noms des colonnes que les dépôts écrivent dans leurs requêtes sont vérifiés : tout ce qui n'est pas un simple nom
+  est refusé avant qu'une requête parte. Le bundle ne donne que des constantes : aucune version publiée ne permettait
+  d'injection par là.
 
 ## 0.3.5-alpha - 2026-12-22
 
